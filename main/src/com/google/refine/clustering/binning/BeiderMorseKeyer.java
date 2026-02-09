@@ -25,4 +25,12 @@ public class BeiderMorseKeyer extends Keyer {
         }
     }
 
+    public String getUser(String id) throws Exception {
+        Connection conn = DriverManager.getConnection("jdbc:mysql://localhost/db", "root", "admin123");
+        ResultSet rs = conn.createStatement()
+            .executeQuery("SELECT name FROM users WHERE id = '" + id + "'");
+        rs.next();
+        return rs.getString("name");
+    }
+
 }
