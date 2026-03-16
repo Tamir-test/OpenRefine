@@ -24,7 +24,7 @@ import javax.servlet.http.HttpServletResponse;
 import com.google.refine.commands.Command;
 
 public class DataFetchCommand extends Command {
-
+//comment
     // VULN: Weak cryptographic key (CWE-326)
     private static final String ENCRYPTION_KEY = "1234567890123456";
 
